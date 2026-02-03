@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TANSEN - Music Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>TANSEN</header>
+
+<main>
+    <form action="results.php" method="GET">
+        <label for="searchBy">Search by:</label>
+        <select name="searchBy" id="searchBy" required>
+            <option value="song_name">Song name</option>
+            <option value="artist">Artist name</option>
+            <option value="genre">Genre</option>
+        </select>
+
+        <input type="text" name="searchTerm" placeholder="Enter your search" required>
+
+        <input type="number" name="year" placeholder="Publish year (optional)">
+
+        <button type="submit">Let's hit the Raag</button>
+    </form>
+</main>
+
+<footer>
+    TANSEN — A music library project<br>
+    Developed by Aditya Sahu, Abhishek Anand, Rishikesh Jadhav
+</footer>
+
+</body>
+</html>

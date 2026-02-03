@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Song - TANSEN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>TANSEN</header>
+
+<main>
+    <h2>Add a New Song</h2>
+    <form action="add_song.php" method="POST">
+        <input type="text" name="song_name" placeholder="Song Name" required>
+        <input type="text" name="artist" placeholder="Artist Name" required>
+        <input type="text" name="genre" placeholder="Genre" required>
+        <input type="number" name="year" placeholder="Published Year" required>
+        <input type="url" name="youtube_link" placeholder="YouTube Link" required>
+        <input type="url" name="artist_image" placeholder="Artist Image URL" required>
+        <button type="submit">Add Song</button>
+    </form>
+</main>
+
+<footer>
+    TANSEN — A music library project<br>
+    Developed by Aditya Sahu, Abhishek Anand, Rishikesh Jadhav
+</footer>
+
+</body>
+</html>
